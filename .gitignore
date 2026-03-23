@@ -1,0 +1,13 @@
+# Virtual environments
+.venv/
+venv/
+venv_mia_tf/
+
+# Python cache/artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter cache
+.ipynb_checkpoints/
